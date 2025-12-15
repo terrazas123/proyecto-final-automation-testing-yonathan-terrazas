@@ -1,0 +1,3 @@
+username,password,expected
+standard_user,secret_sauce,success
+usuario_fake,clave_fake,error

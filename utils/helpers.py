@@ -17,3 +17,14 @@ def add_to_cart(driver, product_index=0):
 
 def open_cart(driver):
     driver.find_element(By.CLASS_NAME, "shopping_cart_link").click()
+
+
+import csv
+
+def read_csv(file_path):
+    data = []
+    with open(file_path, newline="", encoding="utf-8") as csvfile:
+        reader = csv.DictReader(csvfile)
+        for row in reader:
+            data.append(row)
+    return data
